@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WORKS | 한경주 포트폴리오</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a href="../">HOME</a>
+      <a href="./" aria-current="page">WORKS</a>
+      <a href="../profile/">PROFILE</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="section" style="padding-top:40px">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Works</p>
+          <h1 class="section-title">작업물</h1>
+        </div>
+      </div>
+
+      <!-- 분류 버튼: data-filter 값과 카드의 data-category 값이 같으면 보입니다 -->
+      <div class="filters">
+        <button class="filter-btn is-active" data-filter="all">전체</button>
+        <button class="filter-btn" data-filter="company">방송 · 기업</button>
+        <button class="filter-btn" data-filter="freelance">외주</button>
+      </div>
+
+      <div class="cards cols-3">
+        <a class="card reveal" href="seemefeel/" data-category="company">
+          <div class="card-thumb"><img src="../images/home/card-seemefeel.jpg" alt="KBS 심의필"></div>
+          <span class="card-num">PROJECT 01 · 2026.08 – 현재</span>
+          <p class="card-title">KBS 라디오 오리지널 콘텐츠 〈심의필〉</p>
+          <div class="tags"><span class="tag">본편 메인 편집</span><span class="tag">쇼츠·릴스</span><span class="tag">썸네일</span></div>
+        </a>
+        <a class="card reveal" href="klab/" data-category="company">
+          <div class="card-thumb"><img src="../images/home/card-klab.jpg" alt="K-LAB COMPANY"></div>
+          <span class="card-num">PROJECT 02 · 2024.07 – 2024.09</span>
+          <p class="card-title">K-LAB COMPANY</p>
+          <div class="tags"><span class="tag">기획</span><span class="tag">촬영</span><span class="tag">종합 편집</span><span class="tag">모션 그래픽</span></div>
+        </a>
+        <a class="card reveal" href="freelance/" data-category="freelance">
+          <div class="card-thumb"><img src="../images/home/card-freelance.jpg" alt="외주 작업"></div>
+          <span class="card-num">PROJECT 03</span>
+          <p class="card-title">버튜버 빡룡 숏폼 제작</p>
+          <div class="tags"><span class="tag">숏폼</span><span class="tag">자막 연출</span><span class="tag">오디오 편집</span></div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© <span data-year>2026</span> Han Kyungjoo</span>
+      <a href="mailto:hankyungjoo.hkj@gmail.com">hankyungjoo.hkj@gmail.com</a>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
