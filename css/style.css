@@ -333,3 +333,21 @@ main { padding-top: 96px; }
   .side-nav { top: auto; bottom: 16px; transform: none; padding: 8px 12px; }
   .side-nav .arrow { font-size: 22px; }
 }
+
+/* ---------- HOME 첫 화면을 화면 가득 채우기 ----------
+   문구 + 이미지가 한 화면(100svh)에 꽉 차고, INDEX부터는 스크롤해야 보입니다. */
+main:has(> .hero) { padding-top: 0; }
+.hero {
+  position: relative;
+  min-height: 100vh; min-height: 100svh;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: clamp(16px, 3vh, 36px);
+  padding: 90px 0 70px;          /* 위: 메뉴 자리, 아래: SCROLL 표시 자리 */
+}
+.hero h1 { font-size: clamp(30px, min(6.2vw, 10.5vh), 128px); white-space: nowrap; }
+.hero-img { width: auto; height: min(40vh, 62vw); max-width: 90%; margin: 0; object-fit: contain; }
+.hero .scroll-cue { position: absolute; bottom: 24px; left: 50%; translate: -50% 0; margin: 0; }
+@media (max-width: 600px) {
+  .hero h1 { font-size: 7vw; }                       /* 두 줄 모두 화면 폭 안에 들어오게 */
+  .hero-img { height: auto; width: 88%; max-width: 420px; }
+}
