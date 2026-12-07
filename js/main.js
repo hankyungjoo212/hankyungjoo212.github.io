@@ -21,3 +21,23 @@ buttons.forEach((btn) => {
 
 // 3) 푸터의 연도 자동 표시
 document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = new Date().getFullYear(); });
+
+// 4) 작은 썸네일(.spot.pop)을 누르면 사이트 안 팝업에서 영상 재생
+const modal = document.querySelector('.player-modal');
+if (modal) {
+  const frame = modal.querySelector('iframe');
+  const alt = modal.querySelector('.alt');
+  document.querySelectorAll('.spot.pop').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      modal.className = 'player-modal ' + (btn.dataset.shape || '');
+      frame.src = btn.dataset.embed;
+      frame.title = btn.getAttribute('aria-label') || '영상';
+      alt.href = btn.dataset.url;
+      modal.showModal();
+    });
+  });
+  const close = () => modal.close();
+  modal.querySelector('.close').addEventListener('click', close);
+  modal.addEventListener('click', (e) => { if (e.target === modal) close(); });   // 바깥 클릭하면 닫기
+  modal.addEventListener('close', () => { frame.src = ''; });                    // 닫으면 영상 정지
+}

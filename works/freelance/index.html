@@ -25,18 +25,27 @@
       <p class="hero-sub">버튜버 빡룡 숏폼 제작 — 컷 편집 · 자막 연출 · 오디오 편집</p>
     </div>
 
-    <!-- 포트폴리오 PDF 페이지를 잘라 만든 이미지들 (위에서부터 순서대로 이어 붙음) -->
+    <!-- 포트폴리오 PDF를 잘라 만든 이미지 + 그 위에 올린 영상들
+         .spot 의 left/top/width/height(%)는 PDF 속 링크 위치에서 자동 계산된 값입니다. -->
     <article class="work-body" aria-label="외주 작업 상세 내용">
-      <img src="../../images/works/freelance/part-01.jpg" alt="" width="1920" height="1600" loading="lazy" decoding="async">
-      <img src="../../images/works/freelance/part-02.jpg" alt="" width="1920" height="1600" loading="lazy" decoding="async">
-      <img src="../../images/works/freelance/part-03.jpg" alt="" width="1920" height="1194" loading="lazy" decoding="async">
+      <img src="../../images/works/freelance/part-01.jpg" alt="" width="2640" height="2000" loading="lazy" decoding="async">
+      <img src="../../images/works/freelance/part-02.jpg" alt="" width="2640" height="2000" loading="lazy" decoding="async">
+      <img src="../../images/works/freelance/part-03.jpg" alt="" width="2640" height="2000" loading="lazy" decoding="async">
+      <img src="../../images/works/freelance/part-04.jpg" alt="" width="2640" height="591" loading="lazy" decoding="async">
+      <button class="spot pop" style="left:1.534%;top:32.931%;width:31.420%;height:22.349%" data-embed="https://www.youtube.com/embed/dmu7wxPQcJM?rel=0&playsinline=1&autoplay=1" data-url="https://www.youtube.com/shorts/dmu7wxPQcJM" data-shape="tall" aria-label="챗GPT 같은 AI는 왜 진짜 사람처럼 말할까? #vtuber 재생"></button>
+      <button class="spot pop" style="left:34.318%;top:32.931%;width:31.420%;height:22.349%" data-embed="https://www.youtube.com/embed/olFzXEe7pc4?rel=0&playsinline=1&autoplay=1" data-url="https://www.youtube.com/shorts/olFzXEe7pc4" data-shape="tall" aria-label="챗GPT에게 욕배틀을 신청해보았다 #vtuber 재생"></button>
+      <button class="spot pop" style="left:67.045%;top:32.931%;width:31.420%;height:22.349%" data-embed="https://www.youtube.com/embed/-De9ppFspws?rel=0&playsinline=1&autoplay=1" data-url="https://www.youtube.com/shorts/-De9ppFspws" data-shape="tall" aria-label="거기가 파란데 좀비 감염자 아니에요? #vtuber 재생"></button>
+      <button class="spot pop" style="left:1.534%;top:55.894%;width:31.420%;height:22.349%" data-embed="https://www.youtube.com/embed/4h83vr9pPgc?rel=0&playsinline=1&autoplay=1" data-url="https://www.youtube.com/shorts/4h83vr9pPgc" data-shape="tall" aria-label="배그 운동회에서 쩌는 컨트롤 보여준 배린이 #vtuber 재생"></button>
+      <button class="spot pop" style="left:34.318%;top:55.894%;width:31.420%;height:22.349%" data-embed="https://www.youtube.com/embed/Gad5LbZQ8Zg?rel=0&playsinline=1&autoplay=1" data-url="https://www.youtube.com/shorts/Gad5LbZQ8Zg" data-shape="tall" aria-label="발록이 왜 여기서 나와...? #vtuber #메이플랜드 재생"></button>
+      <button class="spot pop" style="left:67.045%;top:55.894%;width:31.420%;height:22.349%" data-embed="https://www.youtube.com/embed/b4P5QZKFKU8?rel=0&playsinline=1&autoplay=1" data-url="https://www.youtube.com/shorts/b4P5QZKFKU8" data-shape="tall" aria-label="말투가 조금 수상한 주민? #모동숲 재생"></button>
     </article>
 
-    <!-- 유튜브 영상 링크를 넣고 싶다면: 이 줄과 아래 닫는 주석 줄을 지우고 주소를 바꾸세요.
-    <div class="video-links">
-      <a href="https://www.youtube.com/watch?v=영상주소" target="_blank" rel="noopener">▶ 영상 보러 가기</a>
-    </div>
-    -->
+<!-- 작은 썸네일을 누르면 뜨는 팝업 플레이어 -->
+<dialog class="player-modal">
+  <button class="close" aria-label="닫기">×</button>
+  <div class="frame"><iframe src="" title="영상" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  <a class="alt" href="#" target="_blank" rel="noopener">재생이 안 되면 원본 사이트에서 보기 ↗</a>
+</dialog>
 
     <nav class="pager wrap">
       <a class="prev" href="../klab/">← K-LAB COMPANY</a>
