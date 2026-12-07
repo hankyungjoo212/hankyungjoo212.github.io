@@ -243,3 +243,19 @@ main { padding-top: 96px; }
 }
 .player-modal .alt { display: block; margin-top: 12px; text-align: center; color: #ddd; font-size: 13px; }
 .player-modal .alt:hover { color: #fff; }
+
+/* ---------- PDF 이미지 속 문장을 웹 글자로 덮어쓰기 ----------
+   (예: 심의필 '어쩌다 편집자'의 인용문을 부크크 명조 Light로 얇게)
+   cqw = 이미지 폭에 비례하는 글자 크기 → 화면 크기가 바뀌어도 이미지와 같은 비율 유지 */
+@font-face {
+  font-family: "BookkMyungjoLight";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2302@1.0/BookkMyungjo-Lt.woff2") format("woff2");
+  font-weight: 300; font-display: swap;
+}
+.work-body { container-type: inline-size; }
+.text-patch {
+  position: absolute; margin: 0;
+  display: flex; align-items: center; justify-content: center;
+  background: #fff; color: #111; text-align: center; white-space: nowrap;
+  font-family: "BookkMyungjoLight", "BookkMyungjo", serif; font-weight: 300;
+}
