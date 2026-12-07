@@ -41,3 +41,12 @@ if (modal) {
   modal.addEventListener('click', (e) => { if (e.target === modal) close(); });   // 바깥 클릭하면 닫기
   modal.addEventListener('close', () => { frame.src = ''; });                    // 닫으면 영상 정지
 }
+
+// 5) 프로젝트 페이지: 키보드 ← → 로도 이전/다음 프로젝트 이동
+document.addEventListener('keydown', (e) => {
+  if (e.metaKey || e.ctrlKey || e.altKey || document.querySelector('dialog[open]')) return;
+  if (/INPUT|TEXTAREA/.test(document.activeElement.tagName)) return;
+  const link = e.key === 'ArrowLeft' ? document.querySelector('.side-nav.prev')
+             : e.key === 'ArrowRight' ? document.querySelector('.side-nav.next') : null;
+  if (link) location.href = link.href;
+});
